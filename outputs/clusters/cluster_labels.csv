@@ -1,0 +1,4 @@
+cluster,auto_name,description
+0,"Cluster 0: low AnyHealthcare, high NoDocbcCost, low Age","5.4% of people; diabetes rate 11.2%. Distinguished by low AnyHealthcare, high NoDocbcCost, low Age."
+1,"Cluster 1: low DiffWalk, low GenHlth, low PhysHlth","69.7% of people; diabetes rate 9.6%. Distinguished by low DiffWalk, low GenHlth, low PhysHlth."
+2,"Cluster 2: high DiffWalk, high GenHlth, high PhysHlth","24.9% of people; diabetes rate 32.1%. Distinguished by high DiffWalk, high GenHlth, high PhysHlth."
