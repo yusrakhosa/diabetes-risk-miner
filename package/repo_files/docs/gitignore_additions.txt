@@ -1,0 +1,7 @@
+# --- add these lines to the repo's .gitignore ---
+data/*.csv
+data/*.csv.gz
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
