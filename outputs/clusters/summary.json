@@ -1,0 +1,9 @@
+{
+  "n_rows": 229474,
+  "pca_components": 16,
+  "pca_variance": 0.870687095035519,
+  "k": 3,
+  "silhouette_k": 0.20577176393341015,
+  "stability_ari": 0.7125984979282458,
+  "iso_outlier_pct": 1.0001133025963727
+}
